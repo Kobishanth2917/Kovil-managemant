@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #FFFDF7;
+    --bg-secondary: #FFF5E6;
+    --accent-saffron: #E8A64A;
+    --accent-gold: #D8B86A;
+    --accent-sage: #A8B58A;
+    --text-primary: #4A3B32;
+    --text-secondary: #806F63;
+  }
+
+  html {
+    background-color: #FFFDF7;
+    color: #4A3B32;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Cormorant Garamond', 'Noto Serif Tamil', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .temple-kolam-pattern {
+    background-image: radial-gradient(rgba(216, 184, 106, 0.16) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .temple-border-subtle {
+    border-color: rgba(216, 184, 106, 0.32);
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFDF7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DFC99B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D8B86A;
+}
